@@ -1,0 +1,56 @@
+[
+    {
+        "id": 6,
+        "date": "2026-12-09T13:28:51+05:00",
+        "target": "https://de.wikipedia.org",
+        "category": "QR-кодтағы сілтеме",
+        "risk": "LOW",
+        "score": 0,
+        "details": "No obvious suspicious URL patterns detected"
+    },
+    {
+        "id": 5,
+        "date": "2026-12-09T12:28:24+05:00",
+        "target": "https://de.wikipedia.org",
+        "category": "QR-кодтағы сілтеме",
+        "risk": "LOW",
+        "score": 0,
+        "details": "No obvious suspicious URL patterns detected"
+    },
+    {
+        "id": 4,
+        "date": "2026-12-09T00:36:53+05:00",
+        "target": "https://de.wikipedia.org",
+        "category": "QR-кодтағы сілтеме",
+        "risk": "LOW",
+        "score": 0,
+        "details": "No obvious suspicious URL patterns detected"
+    },
+    {
+        "id": 3,
+        "date": "2026-12-09T00:35:54+05:00",
+        "target": "http://localhost:8501/",
+        "category": "URL талдауы",
+        "risk": "MEDIUM",
+        "score": 45,
+        "details": "Invalid or unusual domain format; Connection does not use HTTPS"
+    },
+    {
+        "id": 2,
+        "date": "2026-12-09T00:19:52+05:00",
+        "target": "https://de.wikipedia.org",
+        "category": "QR Analysis",
+        "risk": "LOW",
+        "score": 0,
+        "details": "No obvious suspicious URL patterns detected"
+    },
+    {
+        "id": 1,
+        "date": "2026-12-09T00:19:51+05:00",
+        "target": "https://de.wikipedia.org",
+        "category": "QR Analysis",
+        "risk": "LOW",
+        "score": 0,
+        "details": "No obvious suspicious URL patterns detected"
+    }
+]
